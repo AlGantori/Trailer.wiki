@@ -7,6 +7,10 @@
 - https://uniquecampingmarine.com/pages/unclogging-an-rv-toilet?srsltid=AfmBOorzouj3LXQe6_91x16mDWkezqz_aGGIFrEkx1-ZGS_yaLNMTsZq
 - https://uniquecampingmarine.com/blogs/rv-toilet-clogs-series/what-is-an-rv-pyramid-plug?srsltid=AfmBOorugm0t05QcdP2Z2m55K8dvfpPiBgFB6F2Ci1x8wNK-p30FFATL
 
+<img alt="image" src="https://github.com/user-attachments/assets/a9288b2c-b17a-4dc2-ad07-a43950e9ca6e" /> 
+- https://www.happycampers.store/blog/how-to-unclog-an-rv-black-tank-and-an-rv-toilet-diagnosis-and-solution/?srsltid=AfmBOop7gC5BR48jvWGbgV3tv_vZzTySkrhD_LUqhjdvxvFyj7s-mm8T
+
+
 # Maintenance
 <img alt="image" src="https://github.com/user-attachments/assets/06cb8cdc-54c8-46c9-a631-95b3a47ebbe1" />
 
