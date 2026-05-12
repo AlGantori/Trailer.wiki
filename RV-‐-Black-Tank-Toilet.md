@@ -3,6 +3,9 @@
 <img alt="image" src="https://github.com/user-attachments/assets/504a1365-6353-4738-a3bf-14066cea901b" />
 
 
+# Clogs
+- https://uniquecampingmarine.com/pages/unclogging-an-rv-toilet?srsltid=AfmBOorzouj3LXQe6_91x16mDWkezqz_aGGIFrEkx1-ZGS_yaLNMTsZq
+
 # DON'Ts
 - Do NOT put bleach in your toilet
 
