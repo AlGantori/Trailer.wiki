@@ -1,6 +1,11 @@
 # DON'Ts
 - Do NOT put bleach in your toilet
 
+# Tools and Products
+
+✅​ Flow Meter https://www.amazon.com/dp/B0BX7FMF3L
+✅​ Thetford Aqua Kem Treatment https://www.amazon.com/dp/B08N8TP5Y1
+✅​ Liquified Toilet Treatment (I use this exclusively now) https://www.amazon.com/dp/B0BPTHY3X5
 
 
 ![image](http://i.ytimg.com/vi/mmrrOb4sOb8/sddefault.jpg)
