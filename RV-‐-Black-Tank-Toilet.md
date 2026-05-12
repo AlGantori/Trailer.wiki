@@ -5,6 +5,8 @@
 
 # Clogs
 - https://uniquecampingmarine.com/pages/unclogging-an-rv-toilet?srsltid=AfmBOorzouj3LXQe6_91x16mDWkezqz_aGGIFrEkx1-ZGS_yaLNMTsZq
+- https://uniquecampingmarine.com/blogs/rv-toilet-clogs-series/what-is-an-rv-pyramid-plug?srsltid=AfmBOorugm0t05QcdP2Z2m55K8dvfpPiBgFB6F2Ci1x8wNK-p30FFATL
+
 
 # DON'Ts
 - Do NOT put bleach in your toilet
@@ -23,3 +25,6 @@
 
 ![image](http://i.ytimg.com/vi/cuJAK3Cc7dY/sddefault.jpg)
 - https://www.youtube.com/watch?v=cuJAK3Cc7dY
+
+![image](http://i.ytimg.com/vi/C18BKPierH8/sddefault.jpg)
+- https://www.youtube.com/watch?v=C18BKPierH8
