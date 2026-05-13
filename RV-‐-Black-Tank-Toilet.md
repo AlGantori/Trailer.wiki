@@ -11,6 +11,9 @@
 
 - https://www.happycampers.store/blog/how-to-unclog-an-rv-black-tank-and-an-rv-toilet-diagnosis-and-solution/?srsltid=AfmBOop7gC5BR48jvWGbgV3tv_vZzTySkrhD_LUqhjdvxvFyj7s-mm8T
 
+# Repairs
+- https://downsizingmakescents.com/rv-toilet/
+
 
 # Maintenance
 <img alt="image" src="https://github.com/user-attachments/assets/06cb8cdc-54c8-46c9-a631-95b3a47ebbe1" />
@@ -47,3 +50,8 @@
 ![image](http://i.ytimg.com/vi/BWWXnk5PSsI/sddefault.jpg)
 - https://www.youtube.com/watch?v=BWWXnk5PSsI
 
+
+# Q&A
+
+1. RV toilets don't seem to have a P-trap, that's dum design instead they have a ball-valve which basically hold some water in the toilet.
+However when you flush, ie., depress the pedal thus depress the half ball seal, fumes from the black tank will get into your RV, would they NOT?
